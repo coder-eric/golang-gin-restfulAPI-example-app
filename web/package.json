@@ -1,27 +1,23 @@
 {
-  "name": "hello-world",
-  "version": "0.1.0",
-  "homepage": ".",
-  "private": true,
-  "scripts": {
-    "serve": "vue-cli-service serve",
-    "build": "vue-cli-service build",
-    "lint": "vue-cli-service lint"
-  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
   "dependencies": {
-    "vue": "^2.6.6"
+    "core-js": "^3.8.3",
+    "vue": "^2.7.16"
   },
   "devDependencies": {
-    "@vue/cli-plugin-babel": "^3.4.0",
-    "@vue/cli-plugin-eslint": "^3.4.0",
-    "@vue/cli-service": "^3.4.0",
-    "babel-eslint": "^10.0.1",
-    "eslint": "^5.8.0",
-    "eslint-plugin-vue": "^5.0.0",
-    "vue-template-compiler": "^2.5.21"
+    "@babel/eslint-parser": "^7.24.7",
+    "@vue/cli-plugin-babel": "^5.0.8",
+    "@vue/cli-plugin-eslint": "^5.0.8",
+    "@vue/cli-service": "^5.0.8",
+    "eslint": "^8.57.0",
+    "eslint-plugin-vue": "^9.27.0",
+    "vue-template-compiler": "^2.7.16"
   },
   "eslintConfig": {
-    "root": true,
     "env": {
       "node": true
     },
@@ -29,19 +25,29 @@
       "plugin:vue/essential",
       "eslint:recommended"
     ],
-    "rules": {},
     "parserOptions": {
-      "parser": "babel-eslint"
-    }
+      "parser": "@babel/eslint-parser"
+    },
+    "root": true,
+    "rules": {}
   },
-  "postcss": {
-    "plugins": {
-      "autoprefixer": {}
-    }
+  "homepage": ".",
+  "name": "hello-world",
+  "private": true,
+  "scripts": {
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint",
+    "serve": "vue-cli-service serve"
   },
-  "browserslist": [
-    "> 1%",
-    "last 2 versions",
-    "not ie <= 8"
-  ]
+  "version": "0.1.0",
+  "overrides": {
+    "css-select": "^7.0.0",
+    "htmlparser2": "^12.0.0",
+    "domutils": "^4.1.2"
+  },
+  "resolutions": {
+    "css-select": "^7.0.0",
+    "htmlparser2": "^12.0.0",
+    "domutils": "^4.1.2"
+  }
 }
